@@ -10,7 +10,7 @@ Two years in customer solutions at UPS, three AI programs since, and AI systems 
 | | What it is | Built with |
 |---|---|---|
 | **[Recherchekarte](https://github.com/td-sundermeyer/recherchekarte-graph-rag)** | Maps relationships between companies from web sources. Every edge is backed by a verbatim quote, checked in code. Capstone project, 358 of 360 points. [Live demo](https://td-sundermeyer.github.io/recherchekarte-graph-rag/#36) | Python, FastAPI, graph RAG |
-| **[PROVENANCE](https://github.com/td-sundermeyer/provenance)** | My own job application system: rates job postings and drafts cover letters from verified facts only. | n8n, Claude, NocoDB |
+| **[PROVENANCE](https://github.com/td-sundermeyer/provenance)** | My own job application system: rates job postings and drafts cover letters from verified facts only. [Interactive demo](https://td-sundermeyer.github.io/provenance/) | n8n, Claude, NocoDB |
 | **Second Brain** | Personal knowledge system that AI assistants read through my own MCP server, with sources for every answer. *In progress.* | Obsidian, MCP |
 | **Own platform** | Self-hosted server for n8n, databases, search and [my website](https://td-sundermeyer.de) with an AI assistant. | Hetzner, Coolify, Docker |
 | **[HORIZON](https://github.com/td-sundermeyer/horizon)** | Morning briefing: news sources in, a short page and a podcast out. | n8n, OpenAI |
