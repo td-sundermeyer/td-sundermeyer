@@ -17,6 +17,9 @@ My own job application system. It collects job postings, rates how well each one
 **Own platform** · Hetzner, Coolify, Docker
 A small server I run myself: n8n, databases, file storage, search and my website [td-sundermeyer.de](https://td-sundermeyer.de), including an AI assistant that answers questions about my profile.
 
+**Second Brain** · Obsidian, MCP, in progress
+My personal knowledge system. Claude Code and Codex read it through my own MCP server, and every answer points to the note it came from.
+
 **HORIZON** · n8n, OpenAI
 A side project: my personal morning briefing that turns news sources into a short web page and a podcast of about nine minutes.
 
